@@ -7,7 +7,7 @@ Writes exactly one line of UTF-8 text to /output/entry.txt.
 
 import os
 
-LINE = "Venus smiles on your standup this week: your code will ship, your tests will pass, and your rubber duck will ask for a raise."
+LINE = "Venus smiles on your standup this week: your code will ship, your tests will pass, and your rubber duck will file for a raise."
 
 
 def main():
